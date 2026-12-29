@@ -2,7 +2,19 @@
 
 A new engine for the Formula 1 game of 1988, with the graphics in 256 colours, hardware sprites and up to 50 or 60 new pictures a second. The race, the rules and the circuits are the original's: sixteen Grands Prix, eight rivals, fuel, tyres, a turbo that you set by hand, and a radio that tells you what the pits think.
 
-The program plays from the original +3 disk. Nothing of the original is in it. When the file is not on your SD card, the program downloads it.
+The program plays from the original +3 disk. Nothing of the original is in it. When the file is not on your SD card, the program downloads it. It is made with [SPO/OGE](https://github.com/StalePixels/SPOOGE).
+
+<img src="docs/screenshots/monaco.png" width="256" height="192" alt="Eight cars go through a bend in Monaco, with palms behind them and the dashboard below"> <img src="docs/screenshots/title.png" width="256" height="192" alt="The title screen, with a yellow and blue car in front of a sunset"> <img src="docs/screenshots/detroit.png" width="256" height="192" alt="A bend to the left in Detroit, at 161 miles per hour">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Nigel Mansell's GP Enhancer](https://spun.nextbestnetwork.com/catalogue/42u7m4). On a Next with SPUN:
+
+```
+.spun get 42u7m4
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/42u7m4/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/nigel_mansells_grand_prix](https://www.stalepixels.com/dev/spooge/nigel_mansells_grand_prix/).
 
 ## Start
 
